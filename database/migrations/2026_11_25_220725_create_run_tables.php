@@ -31,6 +31,7 @@ return new class extends Migration
             $table->index(['completed_at', 'failed_at', 'cancelled_at', 'created_at'], 'runs_active_index');
             $table->index(['failed_at', 'created_at']);
             $table->index(['cancelled_at', 'created_at']);
+            $table->index(['name', 'created_at']);
             $table->index(['type', 'created_at']);
             $table->index('created_at');
         });
